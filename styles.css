@@ -1126,4 +1126,13 @@ footer .nepali-whisper { color: #f2dca9; }
 @media(max-width:700px){.teddy-heart-scene{min-height:128px}.paubha-flower-seal{width:72px;height:72px}.paubha-flower-seal span{font-size:5.4rem}}
 @media(prefers-reduced-motion:reduce){.teddy-left,.teddy-right,.teddy-heart-big,.paubha-flower-seal,.forever-rings svg,.final-bird-hearts span{animation:none!important}}
 
+/* Make sure the love wheel still spins on mobile */
+@media (prefers-reduced-motion: reduce) {
+  .wheel-shell {
+    transition-property: transform !important;
+    transition-duration: 2.8s !important;
+    transition-timing-function: cubic-bezier(.12, .72, .12, 1) !important;
+    will-change: transform;
+  }
+}
 
