@@ -104,9 +104,10 @@ const LOVE_CONFIG = {
     ];
 
     const defaultPromises = [
-      "Weekly long-distance movie watch party or call in Year 6",
-      "Keep our Malaysia ↔ Pokhara check-ins warm and unhurried",
-      "Send little surprise notes and voice messages just because"
+      "Stand beside you through every challenge",
+      "Peep choosing us, every day",
+      "Make you feel loved, appreciated and special",
+      "Stay honest, loyal and faithful"
     ];
 
     const quiz = [
