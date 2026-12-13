@@ -1,0 +1,1 @@
+Place your photos in this folder, then edit the image paths in LOVE_CONFIG.memories at the top of script.js. Example: photos/our-first-trip.jpg

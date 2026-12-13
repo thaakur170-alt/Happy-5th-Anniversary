@@ -1,0 +1,752 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#581825">
+  <title>Five Years, Forever — Our 5th Anniversary</title>
+  <meta name="description" content="A little love story celebrating five beautiful years together, stepping into Year 6. January 4, 2027.">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=DM+Sans:wght@400;500;600;700&family=Great+Vibes&family=Noto+Serif+Devanagari:wght@400;500;600;700&family=Noto+Sans+Devanagari:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            champagne: '#D4AF37',
+            blush: '#FAD0C4',
+            burgundy: '#581825',
+            crimson: '#8B1E34',
+            cream: '#FFF9F5',
+            rosewood: '#7D3544',
+            ink: '#2E1720'
+          },
+          fontFamily: {
+            display: ['Cormorant Garamond', 'serif'],
+            sans: ['DM Sans', 'sans-serif'],
+            script: ['Great Vibes', 'cursive']
+          }
+        }
+      }
+    };
+  </script>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Reusable inline Red Rose SVG symbol for crisp botanical rendering across sections -->
+  <svg width="0" height="0" class="hidden" aria-hidden="true">
+    <defs>
+      <g id="redRoseBloom">
+        <ellipse cx="32" cy="52" rx="11" ry="6" transform="rotate(-24 32 52)" fill="#2F5D3A"/>
+        <ellipse cx="68" cy="52" rx="11" ry="6" transform="rotate(24 68 52)" fill="#2F5D3A"/>
+        <path d="M50 18 C32 16, 20 30, 24 48 C27 62, 40 70, 50 74 C60 70, 73 62, 76 48 C80 30, 68 16, 50 18 Z" fill="#7D142A"/>
+        <path d="M50 22 C37 22, 28 33, 30 47 C32 58, 41 64, 50 68 C59 64, 68 58, 70 47 C72 33, 63 22, 50 22 Z" fill="#A61C38"/>
+        <path d="M50 27 C40 27, 35 36, 37 46 C39 54, 45 58, 50 61 C55 58, 61 54, 63 46 C65 36, 60 27, 50 27 Z" fill="#C92A4B"/>
+        <path d="M43 37 C43 31, 57 31, 57 37 C57 44, 50 49, 50 49 C50 49, 43 44, 43 37 Z" fill="#540B1B"/>
+        <path d="M46 37 C46 34, 54 34, 54 37 C54 41, 50 44, 50 44 C50 44, 46 41, 46 37 Z" fill="#E34B69"/>
+      </g>
+    </defs>
+  </svg>
+
+  <!-- Opening Curtain Preloader -->
+  <div id="curtainPreloader" class="curtain-preloader" aria-hidden="true">
+    <svg class="curtain-heart" width="76" height="76" viewBox="0 0 100 100">
+      <use href="#redRoseBloom" x="0" y="6"/>
+      <path d="M50 84 C20 64, 14 38, 30 26 C40 19, 48 25, 50 31 C52 25, 60 19, 70 26 C86 38, 80 64, 50 84 Z" fill="none" stroke="#F4DBA0" stroke-width="2.4"/>
+    </svg>
+    <p class="mt-3 font-script text-4xl text-[#f4dba0]">Five Years, Forever</p>
+    <p class="mt-1 text-[10px] uppercase tracking-[.34em] text-white/70">Nepal · Malaysia · Pokhara · Year 6</p>
+  </div>
+
+  <!-- Reading Progress Ribbon -->
+  <div id="scrollRibbon" class="scroll-ribbon" aria-hidden="true"></div>
+
+  <!-- Toast Banner -->
+  <div id="toastBanner" class="toast-banner" role="status" aria-live="polite"></div>
+
+  <!-- Floating sparkle and personal music controls -->
+  <div class="fixed right-4 top-4 z-50 flex items-center gap-2">
+    <button id="trailToggle" type="button" class="music-pill rounded-full px-3 py-3 text-white text-xs" title="Toggle heart & rose sparkle trail" aria-pressed="true" aria-label="Toggle sparkle trail">✦</button>
+    <span id="musicStatus" class="music-pill flex items-center gap-2 rounded-full px-4 py-3 text-white text-xs tracking-wide" aria-live="polite" title="Our anniversary song">
+      <span class="sound-bars" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+      <span>हाम्रो गीत · Our song</span>
+    </span>
+  </div>
+
+  <!-- Clean Top Bar (No clutter section buttons) -->
+  <nav class="minimal-top px-5 py-3" aria-label="Home navigation">
+    <div class="mx-auto flex max-w-6xl items-center justify-between">
+      <a href="#top" class="flex items-center gap-2 font-script text-2xl text-burgundy">
+        <svg width="24" height="24" viewBox="0 0 100 100" aria-hidden="true"><use href="#redRoseBloom"/></svg>
+        <span>Us, Always ♥</span>
+      </a>
+      <span class="text-[11px] uppercase tracking-[.22em] text-[#9b7d78]">Jan 4, 2022 – Jan 4, 2027 · Year 6</span>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <header id="top" class="hero relative flex min-h-screen items-center justify-center px-5 py-24 text-center text-white">
+<div class="hero-himalaya" aria-hidden="true">
+      <span class="hero-cloud cloud-one"></span><span class="hero-cloud cloud-two"></span>
+      <svg viewBox="0 0 1440 330" preserveAspectRatio="none" role="presentation">
+        <path d="M0 270 L145 155 L225 220 L365 75 L490 220 L620 130 L760 245 L910 92 L1040 225 L1185 120 L1320 230 L1440 155 L1440 330 L0 330Z" fill="#3c1725" opacity=".66"/>
+        <path d="M250 176 L365 75 L445 172 L398 150 L365 111 L330 151 L305 145Z M800 162 L910 92 L1000 180 L950 151 L910 122 L875 154 L850 148Z M1100 200 L1185 120 L1260 194 L1218 169 L1185 146 L1150 174Z" fill="#f4e2d1" opacity=".72"/>
+        <path d="M0 290 Q250 250 480 285 T960 275 T1440 270 L1440 330 L0 330Z" fill="#24101a" opacity=".72"/>
+      </svg>
+    </div>
+    <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/40 to-transparent"></div>
+    <div class="relative z-10 mx-auto max-w-5xl">
+      <p class="hero-sub mb-6 text-xs uppercase tracking-[.38em] text-[#f4dba0] sm:text-sm">January 4, 2027 · Five Years &amp; Stepping Into Year 6</p>
+      <div class="hero-title">
+        <p class="mb-3 font-script text-4xl text-[#f5d6ca] sm:text-5xl">To my favourite person</p>
+        <h1 class="serif text-5xl font-medium leading-[.95] sm:text-7xl md:text-8xl">Happy 5th Anniversary,<br><em class="font-normal text-[#f3d994]">My Love!</em></h1>
+      </div>
+      <p class="hero-sub mx-auto mt-7 max-w-3xl text-sm leading-7 text-white/85 sm:text-lg">
+        5 Years of Laughter, Adventures, and Endless Love<br>
+        <span class="nepali-whisper" lang="ne">दूरीले टाढा, मायाले नजिक</span>
+      </p>
+
+      <div class="mx-auto mt-10 grid max-w-2xl grid-cols-5 gap-2 sm:gap-4" aria-label="Time since our story began">
+        <div class="timer-box rounded-2xl px-1 py-4 sm:px-4"><div id="years" class="serif text-3xl sm:text-5xl">04</div><div class="mt-1 text-[9px] uppercase tracking-widest text-white/70 sm:text-xs">Years</div></div>
+        <div class="timer-box rounded-2xl px-1 py-4 sm:px-4"><div id="days" class="serif text-3xl sm:text-5xl">000</div><div class="mt-1 text-[9px] uppercase tracking-widest text-white/70 sm:text-xs">Days</div></div>
+        <div class="timer-box rounded-2xl px-1 py-4 sm:px-4"><div id="hours" class="serif text-3xl sm:text-5xl">00</div><div class="mt-1 text-[9px] uppercase tracking-widest text-white/70 sm:text-xs">Hours</div></div>
+        <div class="timer-box rounded-2xl px-1 py-4 sm:px-4"><div id="minutes" class="serif text-3xl sm:text-5xl">00</div><div class="mt-1 text-[9px] uppercase tracking-widest text-white/70 sm:text-xs">Minutes</div></div>
+        <div class="timer-box rounded-2xl px-1 py-4 sm:px-4"><div id="seconds" class="serif text-3xl sm:text-5xl">00</div><div class="mt-1 text-[9px] uppercase tracking-widest text-white/70 sm:text-xs">Seconds</div></div>
+      </div>
+      <p class="mt-3 text-xs text-white/60">Every second, another reason to be grateful for us.</p>
+
+      <a href="#sky-bridge" class="hero-cta group mt-9 inline-flex items-center gap-3 rounded-full border border-[#e6c875] bg-[#8B1E34]/45 px-7 py-4 text-xs font-semibold uppercase tracking-[.18em] text-white shadow-[0_0_35px_rgba(212,175,55,.35)] backdrop-blur transition hover:bg-[#8B1E34]/75">
+        Begin Our Journey <span class="animate-bounce text-lg">↓</span>
+      </a>
+    </div>
+<div class="absolute bottom-7 left-1/2 z-10 -translate-x-1/2 text-[10px] uppercase tracking-[.35em] text-white/55">Scroll gently · Our story awaits</div>
+  </header>
+
+  <main>
+
+    <!-- Malaysia <-> Pokhara, Nepal Live Bridge -->
+    <section id="sky-bridge" class="bg-[#380d18] px-5 py-20 text-white sm:py-24">
+      <div class="mx-auto max-w-5xl reveal-on-scroll">
+        <div class="text-center">
+          <p class="section-kicker !text-[#e5c77c]">Long-distance connection</p>
+          <p class="nepali-whisper" lang="ne">दूरीले टाढा, मायाले नजिक</p>
+          <span class="gold-line"></span>
+          <p class="mx-auto max-w-xl text-sm leading-7 text-white/70">
+            Before then we were in together; after flying away on June 23, 2025, every call bridges the miles between you and me.
+          </p>
+        </div>
+
+        <div class="mt-10 rounded-3xl border border-[#d4af3744] bg-white/5 p-6 backdrop-blur sm:p-8">
+          <svg viewBox="0 0 800 170" class="w-full" role="img" aria-label="Animated flight arc between Malaysia and Pokhara, Nepal">
+            <path d="M 0 148 L 65 112 L 120 132 L 185 88 L 245 122 L 320 136 L 480 138 L 545 110 L 580 124 L 635 96 L 695 126 L 800 136 L 800 170 L 0 170 Z" fill="rgba(255,245,237,.08)"/>
+            <path d="M 115 124 Q 400 14 685 118" fill="none" stroke="rgba(244,219,160,.45)" stroke-width="2" stroke-dasharray="6 6"/>
+            <path d="M 115 124 Q 400 14 685 118" fill="none" stroke="#F4DBA0" stroke-width="2.2" opacity=".75"/>
+            <g>
+              <circle cx="115" cy="124" r="7" fill="#E34B69"/>
+              <circle cx="115" cy="124" r="14" fill="none" stroke="#F4DBA0" stroke-width="1.5" opacity=".7"/>
+            </g>
+            <g>
+              <circle cx="685" cy="118" r="7" fill="#F4DBA0"/>
+              <circle cx="685" cy="118" r="14" fill="none" stroke="#FAD0C4" stroke-width="1.5" opacity=".7"/>
+            </g>
+            <g>
+              <animateMotion dur="7.5s" repeatCount="indefinite" rotate="auto" path="M 115 124 Q 400 14 685 118"/>
+              <polygon points="0,-6 16,0 0,6 4,0" fill="#FFF9F5"/>
+            </g>
+          </svg>
+
+          <div class="mt-4 grid gap-4 sm:grid-cols-2">
+            <div class="rounded-2xl border border-white/15 bg-black/20 p-5 text-center">
+              <p class="text-[11px] uppercase tracking-[.25em] text-[#f4dba0]">Malaysia · UTC+8</p>
+              <div id="myClock" class="serif mt-1 text-4xl text-white">--:--:--</div>
+              <p class="mt-1 text-xs text-white/65">Since June 23, 2025</p>
+            </div>
+            <div class="rounded-2xl border border-white/15 bg-black/20 p-5 text-center">
+              <p class="text-[11px] uppercase tracking-[.25em] text-[#f4dba0]">Pokhara, Nepal · UTC+5:45</p>
+              <div id="npClock" class="serif mt-1 text-4xl text-white">--:--:--</div>
+              <p class="mt-1 text-xs text-white/65">2h 15m difference · Always in my thoughts</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5-Year Timeline -->
+    <section id="chapters" class="px-5 py-24 sm:py-32">
+      <div class="mx-auto max-w-6xl">
+        <div class="text-center reveal-on-scroll">
+          <p class="section-kicker">The story so far</p>
+          <h2 class="section-title mt-4">Our 5-Year Chapter</h2>
+          <p class="section-nepali" lang="ne">हाम्रो कथाको अर्को पाना</p>
+          <div class="flex items-center justify-center gap-3 my-4">
+            <span class="h-px w-12 bg-[#d4af37]"></span>
+            <svg width="34" height="34" viewBox="0 0 100 100" aria-hidden="true"><use href="#redRoseBloom"/></svg>
+            <span class="h-px w-12 bg-[#d4af37]"></span>
+          </div>
+          <p class="mx-auto max-w-xl text-sm leading-7 text-[#806b6b]">Five chapters, countless little moments, and one beautiful story that keeps becoming our favourite.</p>
+        </div>
+
+        <div class="timeline mt-16">
+          <article class="timeline-row reveal-on-scroll">
+            <div class="timeline-card">
+              <img src="photos/111.jpeg" alt="A couple sharing a quiet romantic moment">
+              <div class="p-6 sm:p-8">
+                <p class="section-kicker">January 4, 2022 · Year one</p>
+                <h3 class="mt-2 text-3xl text-burgundy">The beginning of us</h3>
+                <p class="mt-3 text-sm leading-7 text-[#806b6b]">Somehow, one hello became a thousand conversations, and one moment became the beginning of everything.</p>
+              </div>
+            </div>
+            <span class="timeline-node"></span>
+            <div class="timeline-spacer"></div>
+          </article>
+
+          <article class="timeline-row reveal-on-scroll">
+            <div class="timeline-spacer"></div>
+            <span class="timeline-node"></span>
+            <div class="timeline-card">
+              <img src="photos/23.jpeg" alt="Romantic flowers and celebration">
+              <div class="p-6 sm:p-8">
+                <p class="section-kicker">2023 · Year two</p>
+                <h3 class="mt-2 text-3xl text-burgundy">Growing side by side</h3>
+                <p class="mt-3 text-sm leading-7 text-[#806b6b]">We learned each other's rhythms, celebrated little wins, and discovered that even ordinary days feel special when we share them.</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="timeline-row reveal-on-scroll">
+            <div class="timeline-card">
+              <img src="photos/19.jpeg" alt="Beautiful landscape for a shared adventure">
+              <div class="p-6 sm:p-8">
+                <p class="section-kicker">2024 · Year three</p>
+                <h3 class="mt-2 text-3xl text-burgundy">A thousand little adventures</h3>
+                <p class="mt-3 text-sm leading-7 text-[#806b6b]">New places, familiar jokes, unexpected detours. Being together made every memory brighter.</p>
+              </div>
+            </div>
+            <span class="timeline-node"></span>
+            <div class="timeline-spacer"></div>
+          </article>
+
+          <article class="timeline-row reveal-on-scroll">
+            <div class="timeline-spacer"></div>
+            <span class="timeline-node"></span>
+            <div class="timeline-card">
+              <img src="photos/166.jpeg" alt="Flying away on June 23, 2025">
+              <div class="p-6 sm:p-8">
+                <p class="section-kicker">June 23, 2025 · Year four</p>
+                <h3 class="mt-2 text-3xl text-burgundy">Flew away · Long Distance</h3>
+                <p class="mt-3 text-sm leading-7 text-[#806b6b]">I flew turning our bond into a long-distance love across the miles.</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="timeline-row reveal-on-scroll">
+            <div class="timeline-card">
+              <img src="photos/222.jpeg" alt="Stepping into Year 6 together">
+              <div class="p-6 sm:p-8">
+                <p class="section-kicker">January 4, 2027 · Stepping into Year 6</p>
+                <h3 class="mt-2 text-3xl text-burgundy">Five years, stepping into Year 6</h3>
+                <p class="mt-3 text-sm leading-7 text-[#806b6b]">Five full years behind us and stepping into Year 6 together—still choosing each other across every time zone between miles apart.</p>
+              </div>
+            </div>
+            <span class="timeline-node"></span>
+            <div class="timeline-spacer"></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 50 Reasons Flip Cards -->
+    <section id="reasons" class="bg-[#f7eae5] px-5 py-24 sm:py-28">
+      <div class="mx-auto max-w-6xl">
+        <div class="text-center reveal-on-scroll">
+          <p class="section-kicker">A little list from my heart</p>
+          <h2 class="section-title mt-4">5 Years, 50 Reasons<br><em>Why I Love You</em></h2>
+          <span class="gold-line"></span>
+          <p class="mx-auto max-w-xl text-sm leading-7 text-[#806b6b]">Tap a card to turn it over. Fifty tiny reminders across our five years of why you are my favourite person.</p>
+          <p class="section-nepali" lang="ne">यी पचास कारणमा समेटिएको छ, तिमीप्रतिको मेरो अनगिन्ती माया।</p>
+          <div class="teddy-heart-scene" aria-label="Two big teddy bears reaching toward each other to make a heart">
+            <span class="teddy-bear teddy-left" aria-hidden="true">🧸</span>
+            <span class="teddy-heart-big" aria-hidden="true">♥</span>
+            <span class="teddy-bear teddy-right" aria-hidden="true">🧸</span>
+            <span class="teddy-caption" lang="ne">दुई मुटु, एउटै माया</span>
+          </div>
+<p class="barmala-caption" lang="ne">एकअर्कालाई स्वीकार्दै, सम्मान गर्दै, सधैँ रोज्दै...</p>
+          </div>
+        </div>
+        <div id="reasonsGrid" class="mt-12 grid grid-cols-2 gap-3 sm:grid-cols-3 sm:gap-5 lg:grid-cols-5"></div>
+      </div>
+    </section>
+
+    <!-- Unified Memory Scrapbook & Polaroid Gallery -->
+    <section id="scrapbook" class="px-5 py-24 sm:py-32">
+      <div class="mx-auto max-w-6xl">
+        <div class="text-center reveal-on-scroll">
+          <p class="section-kicker">Snapshots &amp; keepsakes of us</p>
+          <h2 class="section-title mt-4">Our Memory <em>Scrapbook</em></h2>
+          <p class="section-nepali" lang="ne">तिमीसँगका हरेक पल मेरो मनको अमूल्य सम्झना हुन्।</p>
+          <div class="paubha-flower-seal" aria-hidden="true"><span>✿</span><b lang="ne">माया</b><i>✧</i></div>
+          <span class="gold-line"></span>
+          <p class="mx-auto max-w-xl text-sm leading-7 text-[#806b6b]">Our shared moments — tap any Polaroid to view it closely.</p>
+        </div>
+
+        <div id="galleryFilters" class="mt-9 flex flex-wrap justify-center gap-2">
+          <button type="button" class="filter-btn active" data-filter="All">All</button>
+          <button type="button" class="filter-btn" data-filter="Travel">Travel</button>
+          <button type="button" class="filter-btn" data-filter="Dates">Dates</button>
+          <button type="button" class="filter-btn" data-filter="Goofy Moments">Goofy Moments</button>
+        </div>
+
+        <div id="scrapbookGrid" class="mt-10 grid grid-cols-2 gap-5 sm:grid-cols-3 lg:grid-cols-4"></div>
+
+        <!-- Owner-only scrapbook editor -->
+        <div class="owner-only experience-card mx-auto mt-10 max-w-3xl">
+          <h3 class="text-2xl text-burgundy">Owner Studio · Add a memory from your device</h3>
+          <form id="scrapbookForm" class="mt-4 grid gap-3 sm:grid-cols-2">
+            <input id="scrapbookCaption" required maxlength="100" class="rounded-full border border-[#e6d4ca] bg-white px-4 py-3 text-sm" placeholder="A caption for this memory">
+            <select id="scrapbookCategory" class="rounded-full border border-[#e6d4ca] bg-white px-4 py-3 text-sm">
+              <option value="Dates">Dates</option>
+              <option value="Travel">Travel</option>
+              <option value="Goofy Moments">Goofy Moments</option>
+            </select>
+            <input id="scrapbookPhoto" type="file" accept="image/*" required class="min-w-0 rounded-xl border border-[#e6d4ca] bg-white p-3 text-xs sm:col-span-2">
+            <button class="feature-btn sm:col-span-2" type="submit">Add to our scrapbook +</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- Surprise Studio -->
+    <section id="surprises" class="bg-[#fff9f5] px-5 py-24 sm:py-28">
+      <div class="mx-auto max-w-6xl">
+        <div class="text-center reveal-on-scroll">
+          <p class="section-kicker">A little extra magic</p>
+          <h2 class="section-title mt-4">The <em>Surprise Studio</em></h2>
+          <p class="section-nepali" lang="ne">हरेक सानो आश्चर्यमा लुकेको छ अलिकति माया।</p>
+          <span class="gold-line"></span>
+          <p class="mx-auto max-w-xl text-sm leading-7 text-[#806b6b]">Long-distance ideas, open-when notes, a heart-matching game, and Year 6 promises.</p>
+          <div class="paubha-stamp" aria-hidden="true"><span>✿</span><b>प्रेम</b><span>✿</span></div>
+        </div>
+
+        <div class="mt-12 grid gap-5 md:grid-cols-2">
+          <article class="feature-card">
+            <p class="section-kicker">01 · A mystery just for you</p>
+            <h3 class="mt-2 text-3xl text-burgundy">Open a little surprise</h3>
+            <p class="mt-2 text-sm leading-6 text-[#806b6b]">A sweet long-distance note, virtual date, or Year 6 idea is waiting inside.</p>
+            <div id="surpriseResult" class="surprise-result mt-5">Your surprise is still sealed…</div>
+            <div class="mt-4 text-center"><button id="surpriseBtn" type="button" class="feature-btn">Reveal my surprise ✨</button></div>
+          </article>
+
+          <article class="feature-card">
+            <p class="section-kicker">02 · Let fate choose</p>
+            <h3 class="mt-2 text-3xl text-burgundy">Long-distance date roulette</h3>
+            <p class="mt-2 text-sm leading-6 text-[#806b6b]">Can't decide what to do across Malaysia and Pokhara? Let fate pick a real long-distance date.</p>
+            <div id="dateResult" class="surprise-result mt-5">Tonight's long-distance date could be anything…</div>
+            <div class="mt-4 text-center"><button id="dateBtn" type="button" class="feature-btn">Pick our date night ♥</button></div>
+          </article>
+
+          <article class="feature-card">
+            <p class="section-kicker">03 · For every kind of day</p>
+            <h3 class="mt-2 text-3xl text-burgundy">Open when…</h3>
+            <p class="mt-2 text-sm leading-6 text-[#806b6b]">Choose the envelope that matches the moment. A little note will appear below.</p>
+            <div class="mt-5 grid grid-cols-2 gap-2">
+              <button type="button" class="open-when-btn" data-note="You are loved on the easy days, the messy days, and every ordinary day in between. Even from here across miles, I am on your team. Accept my virtual hug and always remember that your'e loved by me ♥">…you need a hug</button>
+              <button type="button" class="open-when-btn" data-note="Remember how we laughed when we were together, I hope we never run out of silly moments on call. 😂">…you need a laugh</button>
+              <button type="button" class="open-when-btn" data-note="Five years strong and stepping into Year 6—I am proud of your strength, your heart, and how we keep showing up. ✨">…you need courage</button>
+              <button type="button" class="open-when-btn" data-note="Close your eyes—whether I'm in Malaysia and you're in Pokhara, you are still my favourite place to come home to. 🌹">…you miss me</button>
+            </div>
+            <div id="openWhenNote" class="surprise-result mt-4">Choose one little envelope above.</div>
+          </article>
+
+          <article class="feature-card">
+            <p class="section-kicker">04 · A tiny brain teaser</p>
+            <h3 class="mt-2 text-3xl text-burgundy">Find our matching hearts</h3>
+            <p class="mt-2 text-sm leading-6 text-[#806b6b]">Flip the tiles and find all six matching pairs. How few moves can you do it in?</p>
+            <div id="matchBoard" class="mt-5 grid grid-cols-4 gap-2"></div>
+            <div class="mt-4 flex items-center justify-between text-xs text-[#987c77]">
+              <span id="matchMoves">Moves: 0</span>
+              <span id="matchPairs">Pairs: 0 / 6</span>
+              <button id="matchRestart" type="button" class="font-bold text-burgundy underline">Shuffle again</button>
+            </div>
+          </article>
+        </div>
+
+        <article class="feature-card mt-5">
+          <div class="grid gap-5 md:grid-cols-[1fr_1.2fr] md:items-center">
+            <div>
+              <p class="section-kicker">05 · Stepping into Year 6</p>
+              <h3 class="mt-2 text-3xl text-burgundy">Year 6 promises &amp; plans</h3>
+              <p class="mt-2 text-sm leading-6 text-[#806b6b]">Our Year 6 long-distance promises. <span class="owner-only text-burgundy font-medium">(Owner Mode active: you can add or remove items.)</span></p>
+            </div>
+            <div>
+              <form id="promiseForm" class="owner-only flex-col gap-2 sm:flex-row">
+                <input id="promiseInput" maxlength="100" required placeholder="e.g. Weekly video movie night in Year 6" class="min-w-0 flex-1 rounded-full border border-[#e6d4ca] bg-white px-5 py-3 text-sm outline-none focus:border-[#b68a39]">
+                <button class="feature-btn" type="submit">Add promise +</button>
+              </form>
+              <div id="promiseList" class="mt-3 grid gap-2"></div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Cotton-Rag Letter Sealed With Burgundy Wax -->
+    <section class="letter-ceremony overflow-hidden px-5 py-24 text-center text-white sm:py-32">
+      <div class="mx-auto max-w-3xl reveal-on-scroll">
+        <p class="section-kicker !text-[#f4dba0]">A keepsake written from my heart</p>
+        <h2 class="section-title mt-4 !text-[#fff8ef]">A Letter, Sealed <em>With Love</em></h2>
+        <p class="nepali-whisper" lang="ne">हरेक शब्दमा तिम्रै नाम, हरेक भावनामा तिम्रै माया।</p>
+        <span class="gold-line"></span>
+        <p class="mx-auto mb-12 max-w-xl text-sm leading-7 text-white/75">A little piece of my heart, written for you on our fifth anniversary. Open it slowly, my love.</p>
+        <div class="envelope-wrap">
+          <div id="envelope" class="stationery-envelope" role="button" tabindex="0" aria-label="Open the anniversary love letter">
+            <div class="stationery-flap"></div>
+            <div class="envelope-corner-flourish" aria-hidden="true">✦</div>
+            <div class="relative z-10 flex h-full flex-col justify-between p-6 text-burgundy">
+              <div class="text-center">
+                <span class="text-[10px] font-semibold uppercase tracking-[.28em] text-[#9c6c35]">A keepsake · January 4, 2027</span>
+                <p class="mt-1 font-script text-3xl sm:text-4xl">To the One I Choose, Always</p>
+              </div>
+              <div class="text-center">
+                <span class="text-[10px] font-semibold uppercase tracking-[.24em] text-[#7d5360]">A little letter, only for you</span>
+              </div>
+            </div>
+            <div class="wax-medallion" aria-hidden="true"><span class="font-script text-2xl text-[#f4dba0]">❤️</span></div>
+          </div>
+          <p id="envelopeHint" class="envelope-hint mt-7 text-[#e8c8bd]">Touch the wax seal to open your letter</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Future Bucket List & Stepping Into Year 6 -->
+    <section id="bucket" class="px-5 py-24 sm:py-28">
+      <div class="mx-auto max-w-5xl">
+        <div class="text-center reveal-on-scroll">
+          <p class="section-kicker">Stepping into Year 6</p>
+          <h2 class="section-title mt-4">Our Future <em>Bucket List</em></h2>
+          <p class="section-nepali" lang="ne">हाम्रो यात्राका नयाँ रङहरू</p>
+          <div class="forever-rings" aria-hidden="true"><svg viewBox="0 0 180 88"><ellipse cx="73" cy="44" rx="43" ry="25" transform="rotate(-24 73 44)" fill="none" stroke="#bd9651" stroke-width="7"/><ellipse cx="107" cy="44" rx="43" ry="25" transform="rotate(24 107 44)" fill="none" stroke="#e7c77f" stroke-width="7"/><path d="M90 14 L95 7 L100 14 L95 21Z" fill="#fff0bd"/><circle cx="95" cy="14" r="3" fill="#fff"/></svg><span>एकअर्काको हात, सधैंभरि</span></div>
+          <span class="gold-line"></span>
+          <p class="mx-auto max-w-xl text-sm leading-7 text-[#806b6b]">Year 6 is ahead of us. Let's fill it with real long-distance moments, reunion dreams, and little plans made real.</p>
+        </div>
+        <div id="bucketGrid" class="mt-12 grid gap-3 sm:grid-cols-2"></div>
+        <p id="bucketProgress" class="mt-6 text-center text-xs uppercase tracking-widest text-[#997d75]">0 of 10 dreams checked off</p>
+      </div>
+    </section>
+
+    <!-- Expanded 8-Question Quiz -->
+    <section class="bg-[#f7eae5] px-5 py-24 sm:py-28">
+      <div class="mx-auto max-w-2xl reveal-on-scroll">
+        <div class="text-center">
+          <p class="section-kicker">Just for fun</p>
+          <h2 class="section-title mt-4">How Well Do You <em>Know Us?</em></h2>
+          <p class="section-nepali" lang="ne">हाम्रा साना रहस्य, हाम्रा ठूला सम्झना।</p>
+          <span class="gold-line"></span>
+          <p class="text-sm leading-7 text-[#806b6b]">Eight little questions about our five years, Nepal, June 23, 2025, Pokhara, long distance, and Year 6.</p>
+        </div>
+        <div class="mt-10 rounded-3xl border border-[#ead9d0] bg-white/85 p-6 shadow-[0_20px_55px_rgba(88,24,37,.08)] sm:p-9">
+          <div class="flex items-center justify-between text-xs text-[#9a7a70]">
+            <span id="quizProgress">QUESTION 1 OF 8</span>
+            <span id="quizScore">0 correct</span>
+          </div>
+          <div class="mt-3 h-1.5 overflow-hidden rounded-full bg-[#f1e4df]">
+            <div id="quizBar" class="h-full w-1/8 rounded-full bg-[#b68a39] transition-all"></div>
+          </div>
+          <h3 id="quizQuestion" class="serif mt-7 text-3xl text-burgundy">When did our story begin?</h3>
+          <div id="quizOptions" class="mt-6 grid gap-3"></div>
+          <p id="quizFeedback" class="mt-5 min-h-6 text-sm font-medium" aria-live="polite"></p>
+          <button id="quizNext" type="button" class="mt-3 hidden rounded-full bg-burgundy px-6 py-3 text-xs font-semibold uppercase tracking-widest text-white transition hover:bg-rosewood">Next question →</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Secret Love Adventure: Scratch Cards, Treasure Hunt, 5 Envelopes, 12-Slice Wheel -->
+    <section id="love-adventure" class="bg-[#fff9f5] px-5 py-24 sm:py-28">
+      <div class="mx-auto max-w-6xl">
+        <div class="text-center reveal-on-scroll">
+          <p class="section-kicker">A new chapter of surprises</p>
+          <h2 class="section-title mt-4">The Secret Love <em>Adventure</em></h2>
+          <p class="section-nepali" lang="ne">मायाले सजिएको हाम्रो आफ्नै सानो संसार।</p>
+          <span class="gold-line"></span>
+          <p class="mx-auto max-w-2xl text-sm leading-7 text-[#806b6b]">Little games, hidden notes, and a 12-choice long-distance spin wheel made for us stepping into Year 6.</p>
+        </div>
+
+        <div class="mt-12 grid gap-6 lg:grid-cols-2">
+          <article class="experience-card">
+            <p class="experience-kicker">01 · A little magic</p>
+            <h3 class="mt-2 text-3xl text-burgundy">Scratch-to-Reveal Love Cards</h3>
+            <p class="my-3 text-sm text-[#806b6b]">Use your finger or mouse to scratch away the gold and reveal a note.</p>
+            <div class="scratch-wrap" id="scratchWrap">
+              <div class="scratch-message" id="scratchMessage">You make my world feel like home. ♡</div>
+              <canvas id="scratchCanvas" aria-label="Scratch this card to reveal a love note"></canvas>
+            </div>
+            <button type="button" class="feature-btn mt-4" id="scratchReset">New love card ↻</button>
+          </article>
+
+          <article class="experience-card">
+            <p class="experience-kicker">02 · Follow the clues</p>
+            <h3 class="mt-2 text-3xl text-burgundy">Our Love Treasure Hunt</h3>
+            <p class="my-3 text-sm text-[#806b6b]">Solve each little clue to unlock the next stop along our story.</p>
+            <div class="reveal-panel">
+              <p id="huntProgress" class="experience-kicker">Clue 1 of 5</p>
+              <p id="huntClue" class="mt-2 font-display text-xl">Where did our story begin? Enter the month in which we became “us”.</p>
+              <div class="mt-4 flex gap-2">
+                <input id="huntAnswer" class="min-w-0 flex-1 rounded-full border border-[#e6d4ca] bg-white px-4 py-3 text-sm outline-none focus:border-[#b68a39]" placeholder="Your answer" autocomplete="off">
+                <button id="huntSubmit" type="button" class="feature-btn">Unlock</button>
+              </div>
+              <p id="huntFeedback" class="mt-3 text-sm" aria-live="polite"></p>
+            </div>
+          </article>
+
+          <article class="experience-card">
+            <p class="experience-kicker">03 · Five little letters</p>
+            <h3 class="mt-2 text-3xl text-burgundy">Five Anniversary Envelopes</h3>
+            <p class="my-3 text-sm text-[#806b6b]">Open each envelope for a different chapter of our five years and stepping into Year 6.</p>
+            <div id="fiveEnvelopes" class="grid grid-cols-2 gap-3 sm:grid-cols-3"></div>
+            <div id="envelopeReveal" class="reveal-panel mt-4" aria-live="polite">Choose an envelope to open your letter. 💌</div>
+          </article>
+
+          <article class="experience-card">
+            <p class="experience-kicker">04 · 12 long-distance &amp; Year 6 choices</p>
+            <h3 class="mt-2 text-3xl text-burgundy">Spin the Love Wheel</h3>
+            <p class="my-3 text-sm text-[#806b6b]">Watch the top gold arrow and let fate choose a real long-distance date or Year 6 plan across Malaysia and Pokhara.</p>
+            <div class="wheel-stage">
+              <svg class="wheel-pointer-arrow" width="44" height="50" viewBox="0 0 44 50" aria-hidden="true">
+                <polygon points="4,4 40,4 22,46" fill="#581825" stroke="#F4DBA0" stroke-width="3.5" stroke-linejoin="round"/>
+                <circle cx="22" cy="11" r="4.5" fill="#F4DBA0"/>
+              </svg>
+              <div id="loveWheel" class="wheel-shell" aria-label="12-choice long-distance date night wheel">
+                <span class="wheel-label" style="transform:translateY(-50%) rotate(-75deg)">Watch party</span>
+                <span class="wheel-label" style="transform:translateY(-50%) rotate(-45deg)">Cook on call</span>
+                <span class="wheel-label" style="transform:translateY(-50%) rotate(-15deg)">Food surprise</span>
+                <span class="wheel-label" style="transform:translateY(-50%) rotate(15deg)">Virtual walk</span>
+                <span class="wheel-label" style="transform:translateY(-50%) rotate(45deg)">Co-op games</span>
+                <span class="wheel-label" style="transform:translateY(-50%) rotate(75deg)">Voice letter</span>
+                <span class="wheel-label" style="transform:translateY(-50%) rotate(105deg)">Playlist swap</span>
+                <span class="wheel-label" style="transform:translateY(-50%) rotate(135deg)">Plan reunion</span>
+                <span class="wheel-label" style="transform:translateY(-50%) rotate(165deg)">Red rose note</span>
+                <span class="wheel-label" style="transform:translateY(-50%) rotate(195deg)">Stargaze call</span>
+                <span class="wheel-label" style="transform:translateY(-50%) rotate(225deg)">Year 6 dream</span>
+                <span class="wheel-label" style="transform:translateY(-50%) rotate(255deg)">Tea &amp; talk</span>
+                <div class="wheel-center-cap" aria-hidden="true">🌹</div>
+              </div>
+            </div>
+            <div class="mt-4 text-center">
+              <button id="spinWheel" type="button" class="feature-btn">Spin our 12-choice wheel ✨</button>
+              <p id="wheelResult" class="wheel-result-panel" aria-live="polite">Your next long-distance date is waiting…</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Our Universe with Constellation Lines -->
+    <section id="our-universe" class="bg-[#2d1119] px-5 py-24 text-white sm:py-28">
+      <div class="mx-auto max-w-5xl reveal-on-scroll">
+        <div class="text-center">
+          <p class="section-kicker !text-[#e5c77c]">A sky full of us</p>
+          <h2 class="section-title mt-4 !text-[#fff5ed]">Our <em>Universe</em></h2>
+          <p class="nepali-whisper" lang="ne">जहाँ तिमी, त्यहीँ मेरो संसार।</p>
+          <span class="gold-line"></span>
+          <p class="mx-auto max-w-xl text-sm leading-7 text-white/65">Tap the stars to light up our constellation and reveal little notes for Year 6.</p>
+        </div>
+
+        <div id="universeField" class="star-field mt-10">
+          <svg id="constellationSvg" viewBox="0 0 100 100" preserveAspectRatio="none" class="pointer-events-none absolute inset-0 h-full w-full" aria-hidden="true">
+            <polyline id="constellationPath" points="" fill="none" stroke="rgba(244, 219, 160, 0.65)" stroke-width="0.55" stroke-dasharray="1.4 1.1"/>
+          </svg>
+          <span class="pointer-events-none absolute left-1/2 top-1/2 z-10 -translate-x-1/2 -translate-y-1/2 font-script text-4xl text-[#f2d59a]">You + Me</span>
+        </div>
+
+        <div id="universeMessage" class="mx-auto mt-5 min-h-16 max-w-2xl rounded-2xl border border-[#d4af3744] bg-white/5 p-5 text-center font-display text-xl text-[#f6dfb4]">
+          Choose a star in our little universe. ✦
+        </div>
+      </div>
+    </section>
+
+    <!-- Anniversary Countdown & Persistent Sealed Keepsake Surprise -->
+    <section id="anniversary-countdown" class="bg-[#f7eae5] px-5 py-24 sm:py-28">
+      <div class="mx-auto max-w-4xl text-center reveal-on-scroll">
+        <p class="section-kicker">A surprise is waiting</p>
+        <h2 class="section-title mt-4">The Anniversary <em>Countdown</em></h2>
+        <p class="section-nepali" lang="ne">तिमीलाई भेट्ने हरेक पलको प्रतीक्षा पनि प्यारो छ।</p>
+        <span class="gold-line"></span>
+        <p class="mx-auto max-w-xl text-sm leading-7 text-[#806b6b]">A countdown to January 4, 2027—and a sealed keepsake surprise for our 5th anniversary &amp; Year 6.</p>
+
+        <div class="experience-card mt-9">
+          <div class="grid grid-cols-4 gap-2 sm:gap-5">
+            <div><div id="annDays" class="countdown-number">--</div><p class="text-[9px] uppercase tracking-widest text-[#9a7a70]">Days</p></div>
+            <div><div id="annHours" class="countdown-number">--</div><p class="text-[9px] uppercase tracking-widest text-[#9a7a70]">Hours</p></div>
+            <div><div id="annMinutes" class="countdown-number">--</div><p class="text-[9px] uppercase tracking-widest text-[#9a7a70]">Minutes</p></div>
+            <div><div id="annSeconds" class="countdown-number">--</div><p class="text-[9px] uppercase tracking-widest text-[#9a7a70]">Seconds</p></div>
+          </div>
+
+          <div id="countdownLock" class="reveal-panel mt-7">
+            🔒 The anniversary-day keepsake surprise is sealed until January 4, 2027 (or can be previewed in Owner Mode).
+          </div>
+
+          <button id="anniversaryUnlock" type="button" class="feature-btn mt-4" hidden>
+            Open our anniversary surprise ♥
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Private Secret Door -->
+    <section id="secret-song" class="px-5 py-24 sm:py-28">
+      <div class="mx-auto grid max-w-2xl gap-8">
+        <article class="experience-card">
+          <p class="experience-kicker">A secret between us</p>
+          <h2 class="mt-2 text-3xl text-burgundy">A Little <em>message</em></h2>
+          <p class="my-3 text-sm leading-7 text-[#806b6b]">Tell me these magical words so that I can share something to you - <strong>I love you</strong>.</p>
+          <form id="secretForm" class="flex gap-2">
+            <input id="secretPassword" type="password" class="min-w-0 flex-1 rounded-full border border-[#e6d4ca] px-4 py-3 text-sm" placeholder="Our secret word">
+            <button class="feature-btn" type="submit">Unlock</button>
+          </form>
+          <p id="secretFeedback" class="mt-3 text-sm" aria-live="polite"></p>
+        </article>
+
+
+      </div>
+    </section>
+
+    <!-- Grand Finale with Red Rose Bouquet -->
+    <section id="grand-finale" class="overflow-hidden bg-[#581825] px-5 py-24 text-center text-white sm:py-32">
+      <div class="mx-auto max-w-3xl reveal-on-scroll">
+        <div class="flex items-center justify-center gap-2 mb-4" aria-hidden="true">
+          <svg width="42" height="42" viewBox="0 0 100 100"><use href="#redRoseBloom"/></svg>
+          <svg width="54" height="54" viewBox="0 0 100 100"><use href="#redRoseBloom"/></svg>
+          <svg width="42" height="42" viewBox="0 0 100 100"><use href="#redRoseBloom"/></svg>
+        </div>
+        <p class="section-kicker !text-[#e5c77c]">One last little surprise</p>
+        <h2 class="section-title mt-4 !text-[#fff5ed]">The Grand <em>Finale</em></h2>
+        <div class="final-bird-hearts" aria-hidden="true"><span>♡</span><span>♡</span><span>✧</span></div>
+                <p class="nepali-whisper" lang="ne">माया सधैंभरि, कथा कहिल्यै नसकिने</p>
+        <span class="gold-line"></span>
+        <p class="mx-auto max-w-xl text-sm leading-7 text-white/70">When you've explored our little world, press the button for a sky full of red roses, gold, and love.</p>
+        <button id="grandFinaleBtn" type="button" class="mt-8 rounded-full border border-[#e6c875] bg-[#8B1E34]/55 px-8 py-4 text-xs font-semibold uppercase tracking-[.18em] text-white transition hover:bg-[#8B1E34]/85">
+          Reveal my final message ♥
+        </button>
+        <div id="grandFinaleMessage" class="mt-8 hidden rounded-3xl border border-[#e5c77c66] bg-white/5 p-8">
+          <p class="font-script text-4xl text-[#f3d994]">To my favourite person,</p>
+          <p class="mt-4 font-display text-2xl leading-relaxed">
+            Five years down, stepping into Year 6 together. I am so glad that we're together from back then in 2022 till now and hope to be together for the rest of my life. Happy 5th anniversary, my love. 🌹
+          </p>
+          <p class="nepali-whisper" lang="ne">हाम्रो माया, सधैंभरि।</p>
+          <p class="mt-5 text-xs uppercase tracking-[.25em] text-[#f3d994]">January 4, 2027 · Into Year 6 · Always us</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer with Private Owner Unlock -->
+  <footer class="bg-[#2d1119] px-5 py-16 text-center text-white">
+    <p class="font-script text-4xl text-[#e8c77b]">Forever &amp; Always</p>
+    <p class="nepali-whisper" lang="ne">हाम्रो माया, सधैंभरि</p>
+    <p class="mt-3 text-xs uppercase tracking-[.3em] text-white/65">January 4, 2027 · Five years together · Into Year 6</p>
+    <div class="mx-auto my-7 h-px max-w-xs bg-gradient-to-r from-transparent via-[#d4af37] to-transparent"></div>
+    <p class="font-display text-2xl text-white/90">“Every love story is beautiful, but ours is my favourite.”</p>
+    <p class="nepali-whisper mt-4" lang="ne">तिमी नै मेरो सबैभन्दा सुन्दर संयोग हौ।</p>
+    <div class="mt-8 flex items-center justify-center gap-4 text-[11px] tracking-widest text-white/45">
+      <span>MADE WITH LOVE · FOR OUR NEXT CHAPTER</span>
+      <button id="ownerTriggerBtn" type="button" class="rounded-full border border-white/20 px-3 py-1 text-[10px] uppercase tracking-wider text-[#f4dba0] transition hover:border-[#d4af37]">
+        🔑 Owner
+      </button>
+    </div>
+  </footer>
+
+  <!-- Private Owner Dock -->
+  <aside id="ownerDock" class="owner-dock hidden" aria-label="Owner controls">
+    <div class="flex items-center justify-between border-b border-white/15 pb-2">
+      <span class="text-xs font-semibold uppercase tracking-widest text-[#f4dba0]">Owner Mode Active</span>
+      <button id="ownerLockBtn" type="button" class="text-xs text-white/70 hover:text-white">Lock ✕</button>
+    </div>
+    <div id="ownerLoginBox" class="mt-3">
+      <p class="text-xs text-white/75">Enter owner key to edit memories &amp; promises or unlock locked previews:</p>
+      <form id="ownerLoginForm" class="mt-2 flex gap-2">
+        <input id="ownerKeyInput" type="password" required placeholder="Owner key" class="min-w-0 flex-1 rounded-full bg-white/10 px-3 py-2 text-xs text-white outline-none focus:ring-1 focus:ring-[#d4af37]">
+        <button type="submit" class="rounded-full bg-[#d4af37] px-4 py-2 text-xs font-bold text-[#2d1119]">Enter</button>
+      </form>
+    </div>
+    <div id="ownerToolsBox" class="mt-3 hidden space-y-2">
+      <button id="unlockAllFeaturesBtn" type="button" class="w-full rounded-full bg-[#8B1E34] px-4 py-2.5 text-xs font-bold uppercase tracking-wider text-white border border-[#e6c875]/60 hover:bg-[#a6223d]">
+        ✨ Unlock All Locked Features
+      </button>
+      <button id="resetLocalDataBtn" type="button" class="w-full rounded-full border border-white/20 px-4 py-2 text-xs text-white/80 hover:bg-white/10">
+        Reset Saved Local Data
+      </button>
+    </div>
+  </aside>
+
+  <!-- Photo Lightbox -->
+  <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="Memory photo viewer">
+    <button id="lightboxClose" type="button" class="absolute right-6 top-5 text-4xl text-white cursor-pointer" aria-label="Close lightbox">×</button>
+    <div class="text-center">
+      <img id="lightboxImage" src="" alt="">
+      <p id="lightboxCaption" class="lightbox-caption"></p>
+    </div>
+  </div>
+
+  <!-- Cotton-Rag Unfolding Love Letter Modal (Stays open cleanly until explicitly closed) -->
+  <div id="letterModal" class="keepsake-modal" role="dialog" aria-modal="true" aria-label="Unfolded 5th anniversary love letter">
+    <article id="letterSheet" class="cotton-sheet letter-keepsake">
+      <button id="closeLetterModal" type="button" class="letter-close" aria-label="Close love letter">×</button>
+      <div class="letter-paper-frame">
+        <div class="letter-ornament" aria-hidden="true"><span>✦</span><i>♥</i><span>✦</span></div>
+        <p class="letter-overline">A keepsake for our fifth anniversary</p>
+        <p class="letter-date">January 4, 2027 <span>·</span> Five years of us</p>
+        <div class="letter-monogram" aria-hidden="true">♥</div>
+        <h3 class="letter-heading">My Dearest Love</h3>
+        <p class="letter-subheading">To my favourite person, in every place and every lifetime</p>
+        <p class="letter-nepali" lang="ne">तिमी मेरो आज, मेरो भोलि, र हरेक जन्मको रोजाइ हौ।</p>
+        <div class="letter-rule" aria-hidden="true"><span>❦</span></div>
+        <div class="letter-copy serif">
+          <p>Five years. When I think about all the days behind us—from day 1 until now and continuing our long-distance journey, I don't just remember dates or places. I remember how deeply I still want you in every moment.</p>
+          <p>Thank you for being my person through every change, every call, every voice note, and every quiet day in between. Distance has only shown how steady and real our love is.</p>
+          <p>As we step into Year 6 together, I cannot promise that every day will be effortless, but I promise to keep showing up, keep planning our next reunions, keep laughing with you, and keep choosing us.</p>
+        </div>
+        <div class="letter-signoff">
+          <span class="letter-signoff-small">Forever yours,</span>
+          <span class="letter-signature">All my love ♥</span>
+          <span class="letter-nepali" lang="ne">तिम्रै साथ, हरेक जन्ममा।</span>
+          <span class="letter-signoff-year">and every year still to come</span>
+        </div>
+        <div class="letter-bottom-mark" aria-hidden="true">✧ &nbsp; US, ALWAYS &nbsp; ✧</div>
+      </div>
+      <div class="letter-actions">
+        <button id="closeLetterBtnFooter" type="button" class="feature-btn">Fold the letter</button>
+      </div>
+    </article>
+  </div>
+
+  <!-- Persistent Anniversary Keepsake Surprise Modal (Never auto-closes) -->
+  <div id="anniversarySurpriseModal" class="keepsake-modal" role="dialog" aria-modal="true" aria-label="5th Anniversary Keepsake Surprise">
+    <article id="anniversarySurpriseSheet" class="cotton-sheet">
+      <button id="closeAnniversarySurprise" type="button" class="absolute right-5 top-4 text-2xl text-[#806b6b] transition hover:text-burgundy cursor-pointer" aria-label="Close anniversary keepsake">×</button>
+      <div class="flex justify-center" aria-hidden="true">
+        <svg width="56" height="56" viewBox="0 0 100 100"><use href="#redRoseBloom"/></svg>
+      </div>
+      <p class="mt-2 text-center text-[11px] font-semibold uppercase tracking-[.28em] text-[#8B1E34]">January 4, 2027 · Official Year 6 Keepsake</p>
+      <h3 class="serif mt-2 text-center text-3xl text-burgundy sm:text-4xl">Five Years &amp; Stepping Into Year 6</h3>
+      <span class="gold-line"></span>
+      <div class="serif space-y-4 text-left text-lg leading-8 text-[#5d4140] sm:text-xl">
+        <p>Happy 5th Anniversary, my love. Across miles and every long-distance call between us, you have remained my constant home.</p>
+        <p>Stepping into Year 6 on January 4, 2027 means new virtual dates, voice notes saved like treasures, closer reunions, and a lifetime of choosing each other again and again.</p>
+        <p class="font-semibold text-burgundy">Your Year 6 Keepsake Promise: A dedicated reunion countdown, twelve new long-distance dates, and a bouquet of red roses waiting for the moment we stand side by side again. 🌹</p>
+      </div>
+      <div class="mt-7 flex items-center justify-between border-t border-[#e5d2c3] pt-4">
+        <span class="font-script text-3xl text-[#8B1E34]">Here is to Year 6 &amp; beyond ♥</span>
+        <button id="closeAnniversarySurpriseFooter" type="button" class="feature-btn">Close Keepsake</button>
+      </div>
+    </article>
+  </div>
+
+  <button id="backTop" type="button" class="back-top" aria-label="Back to top">↑</button>
+
+
+<audio id="bgMusic" src="photos/asdf.mp3" autoplay loop preload="auto" playsinline></audio>
+  <script src="script.js" defer></script>
+
+</body>
+</html>
