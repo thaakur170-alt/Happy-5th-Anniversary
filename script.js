@@ -10,18 +10,18 @@ const LOVE_CONFIG = {
   heroLine: "Happy 5th Anniversary,",
   heroName: "My Love!",
   memories: [
-     { caption: 'A little mirror-side moment', category: 'Goofy Moments', image: 'photos/12.webp' },
-    { caption: 'A heart made with our hands', category: 'Dates', image: 'photos/WhatsApp Image 2026-12-13 at 12.19.21 AM.webp' },
-    { caption: 'The way you look at me', category: 'Dates', image: 'photos/14.webp' },
-    { caption: 'A birthday wish together', category: 'Dates', image: 'photos/23.webp' },
-    { caption: 'Miles apart, still close', category: 'Goofy Moments', image: 'photos/27.webp' },
-    { caption: 'A day in our traditional colours', category: 'Dates', image: 'photos/26.webp' },
-    { caption: 'A moment dressed up together', category: 'Dates', image: 'photos/24.webp' },
-    { caption: 'One of my favourite smiles', category: 'Dates', image: 'photos/25.webp' },
-    { caption: 'Just us, close and happy', category: 'Dates', image: 'photos/22.webp' },
-    { caption: 'A quiet moment together', category: 'Goofy Moments', image: 'photos/2.webp' },
-    { caption: 'Our little close-up', category: 'Dates', image: 'photos/3.webp' },
-    { caption: 'Holding on to this moment', category: 'Dates', image: 'photos/4.webp' }
+     { caption: 'A little mirror-side moment', category: 'Goofy Moments', image: 'photos/12.jpeg' },
+    { caption: 'A heart made with our hands', category: 'Dates', image: 'photos/WhatsApp Image 2026-12-13 at 12.19.21 AM.jpeg' },
+    { caption: 'The way you look at me', category: 'Dates', image: 'photos/14.jpeg' },
+    { caption: 'A birthday wish together', category: 'Dates', image: 'photos/23.jpeg' },
+    { caption: 'Miles apart, still close', category: 'Goofy Moments', image: 'photos/27.jpeg' },
+    { caption: 'A day in our traditional colours', category: 'Dates', image: 'photos/26.jpeg' },
+    { caption: 'A moment dressed up together', category: 'Dates', image: 'photos/24.jpeg' },
+    { caption: 'One of my favourite smiles', category: 'Dates', image: 'photos/25.jpeg' },
+    { caption: 'Just us, close and happy', category: 'Dates', image: 'photos/22.jpeg' },
+    { caption: 'A quiet moment together', category: 'Goofy Moments', image: 'photos/2.jpeg' },
+    { caption: 'Our little close-up', category: 'Dates', image: 'photos/3.jpeg' },
+    { caption: 'Holding on to this moment', category: 'Dates', image: 'photos/4.jpeg' }
     ]
 };
 
